@@ -1,0 +1,16 @@
+# data and model weights are too large for Git
+data/
+outputs/
+*.pt
+*.onnx
+*.tif
+*.tiff
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+
+# front end
+node_modules/
+dist/
