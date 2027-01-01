@@ -5,6 +5,7 @@ Grading building damage from before and after satellite images, tested on events
 | Folder | What is in it |
 |---|---|
 | [`training/`](training) | Three notebooks, one per model. Made for Kaggle |
+| [`Kaggle Training 3/`](Kaggle%20Training%203) | One notebook that trains all three models at once on two T4 GPUs, with its own step-by-step README |
 | [`frontend/`](frontend) | The dashboard, in React |
 
 > **Status:** the three notebooks have **not been run in full yet**, so there are no results. The dashboard shows **sample data** and is not connected to a model.
